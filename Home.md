@@ -1,4 +1,4 @@
 Welcome to the hw-transport-android-ble wiki!
 
 
-Internal state Machine 
+[Internal State Machine](https://github.com/LedgerHQ/hw-transport-android-ble/wiki/Internal-State-machine)
